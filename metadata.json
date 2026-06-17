@@ -1,0 +1,6 @@
+{
+  "name": "DevNexus AI",
+  "description": "Mentor técnico sênior e assistente de IA especialista para desenvolvedores Web, Mobile, e Game Dev. Tire dúvidas, valide códigos e monte arquiteturas com precisão.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
